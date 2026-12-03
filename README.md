@@ -17,8 +17,6 @@
   <img src="./images/contriboom/game.svg" alt="Contribution bomber animation" width="100%" />
 </p>
 
-<p align="center"><sub>Generated from my real contribution calendar.</sub></p>
-
 ```bash
 $ whoami
 # snowbitx (Cynnie) · Frontend Engineer · Vue Ecosystem Contributor
