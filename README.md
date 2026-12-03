@@ -14,10 +14,10 @@
 <h2 align="center">💣 Contribution Bomber</h2>
 
 <p align="center">
-  <img src="./images/contribution-bomber/arena.svg" alt="Cyn Bomber — animated from real contribution days" width="100%" />
+  <img src="./images/contriboom/game.svg" alt="Contribution bomber animation" width="100%" />
 </p>
 
-<p align="center"><sub>Bombs are placed on real contribution days from the past year. Blast, clear, rebuild.</sub></p>
+<p align="center"><sub>Generated from my real contribution calendar.</sub></p>
 
 ```bash
 $ whoami
